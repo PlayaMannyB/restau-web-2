@@ -1,1224 +1,854 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-PH">
 
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- 
-    - primary meta tags
-  -->
-  <title>Grilli - Amazing & Delicious Food</title>
-  <meta name="title" content="Grilli - Amazing & Delicious Food">
-  <meta name="description" content="This is a Restaurant html template made by codewithsadee">
+  <title>Alab — Modern Filipino Hearth &amp; Kitchen</title>
+  <meta name="title" content="Alab — Modern Filipino Hearth &amp; Kitchen">
+  <meta name="description" content="Fire-kissed modern Filipino dining in Legazpi Village, Makati. Explore seasonal hearth tasting menus, coastal kinilaw, and reserve your table online.">
+  <meta name="author" content="Manuel Babaran">
 
-  <!-- 
-    - favicon
-  -->
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_PH">
+  <meta property="og:title" content="Alab — Modern Filipino Hearth &amp; Kitchen">
+  <meta property="og:description" content="Fire-kissed modern Filipino dining in Legazpi Village, Makati. Seasonal hearth menus, archipelago seafood, and online table reservations.">
+  <meta property="og:image" content="./assets/images/alab-dining-room.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alab — Modern Filipino Hearth &amp; Kitchen">
+  <meta name="twitter:description" content="Fire-kissed modern Filipino dining in Legazpi Village, Makati.">
+  <meta name="twitter:image" content="./assets/images/alab-dining-room.jpg">
+
   <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
 
-  <!-- 
-    - google font link
-  -->
+  <!-- Fonts: Playfair Display + Plus Jakarta Sans + IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- 
-    - custom css link
-  -->
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!-- 
-    - preload images
-  -->
   <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg">
-  <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg">
-  <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg">
-
 </head>
 
 <body id="top">
 
-  <!-- 
-    - #PRELOADER
-  -->
-
-  <div class="preload" data-preaload>
-    <div class="circle"></div>
-    <p class="text">Grilli</p>
+  <!-- Preloader -->
+  <div class="preload" data-preload aria-hidden="true">
+    <div class="preload-ring"></div>
+    <p class="preload-text">Alab</p>
   </div>
 
-
-
-
-
-  <!-- 
-    - #TOP BAR
-  -->
-
-  <div class="topbar">
-    <div class="container">
-
-      <address class="topbar-item">
-        <div class="icon">
+  <!-- Desktop Top Info Bar -->
+  <div class="topbar" data-topbar>
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <button type="button" class="topbar-item" data-open-location>
           <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
-        </div>
-
-        <span class="span">
-          Restaurant St, Delicious City, London 9578, UK
-        </span>
-      </address>
-
-      <div class="separator"></div>
-
-      <div class="topbar-item item-2">
-        <div class="icon">
+          <span>142 Paseo de Roxas, Legazpi Village, Makati</span>
+        </button>
+        <div class="separator-diamond" aria-hidden="true"></div>
+        <span class="topbar-item">
           <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
-        </div>
-
-        <span class="span">Daily : 8.00 am to 10.00 pm</span>
+          <span>Daily · 11:30 AM – 10:30 PM</span>
+        </span>
       </div>
 
-      <a href="tel:+11234567890" class="topbar-item link">
-        <div class="icon">
+      <div class="topbar-group">
+        <a href="tel:+63285550194" class="topbar-item">
           <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
-        </div>
-
-        <span class="span">+1 123 456 7890</span>
-      </a>
-
-      <div class="separator"></div>
-
-      <a href="mailto:booking@restaurant.com" class="topbar-item link">
-        <div class="icon">
+          <span class="mono-num">+63 2 8555 0194</span>
+        </a>
+        <div class="separator-diamond" aria-hidden="true"></div>
+        <a href="mailto:reservations@alabmanila.ph" class="topbar-item">
           <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
-        </div>
-
-        <span class="span">booking@restaurant.com</span>
-      </a>
-
+          <span>reservations@alabmanila.ph</span>
+        </a>
+      </div>
     </div>
   </div>
 
-
-
-
-
-  <!-- 
-    - #HEADER
-  -->
-
+  <!-- 3-Zone Header -->
   <header class="header" data-header>
-    <div class="container">
-
-      <a href="#" class="logo">
-        <img src="./assets/images/logo.svg" width="160" height="50" alt="Grilli - Home">
+    <div class="container header-inner">
+      <a href="#home" class="header-logo" aria-label="Alab Manila Home">
+        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="40" height="40" rx="8" stroke="#E5A93C" stroke-width="1.5"/>
+          <path d="M22 8.5C22 8.5 28 14.5 28 21.2C28 24.9 25.3 27.8 22 27.8C18.7 27.8 16 24.9 16 21.2C16 18.4 17.5 15.8 19 14.1C18.7 16.3 19.9 17.9 21.3 18.4C20.5 15.4 22 8.5 22 8.5Z" fill="#E5A93C"/>
+          <path d="M13 33.5H31" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-wordmark">ALAB</span>
       </a>
 
-      <nav class="navbar" data-navbar>
-
-        <button class="close-btn" aria-label="close menu" data-nav-toggler>
-          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
-        </button>
-
-        <a href="#" class="logo">
-          <img src="./assets/images/logo.svg" width="160" height="50" alt="Grilli - Home">
-        </a>
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <a href="#home" class="navbar-link hover-underline active">
-              <div class="separator"></div>
-
-              <span class="span">Home</span>
-            </a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#menu" class="navbar-link hover-underline">
-              <div class="separator"></div>
-
-              <span class="span">Menus</span>
-            </a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#about" class="navbar-link hover-underline">
-              <div class="separator"></div>
-
-              <span class="span">About Us</span>
-            </a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link hover-underline">
-              <div class="separator"></div>
-
-              <span class="span">Our Chefs</span>
-            </a>
-          </li>
-
-          <li class="navbar-item">
-            <a href="#" class="navbar-link hover-underline">
-              <div class="separator"></div>
-
-              <span class="span">Contact</span>
-            </a>
-          </li>
-
-        </ul>
-
-        <div class="text-center">
-          <p class="headline-1 navbar-title">Visit Us</p>
-
-          <address class="body-4">
-            Restaurant St, Delicious City, <br>
-            London 9578, UK
-          </address>
-
-          <p class="body-4 navbar-text">Open: 9.30 am - 2.30pm</p>
-
-          <a href="mailto:booking@grilli.com" class="body-4 sidebar-link">booking@grilli.com</a>
-
-          <div class="separator"></div>
-
-          <p class="contact-label">Booking Request</p>
-
-          <a href="tel:+88123123456" class="body-1 contact-number hover-underline">
-            +88-123-123456
+      <nav class="navbar" data-navbar aria-label="Primary Navigation">
+        <div class="navbar-drawer-head">
+          <a href="#home" class="header-logo" data-nav-link aria-label="Alab Manila Home">
+            <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" rx="8" stroke="#E5A93C" stroke-width="1.5"/>
+              <path d="M22 8.5C22 8.5 28 14.5 28 21.2C28 24.9 25.3 27.8 22 27.8C18.7 27.8 16 24.9 16 21.2C16 18.4 17.5 15.8 19 14.1C18.7 16.3 19.9 17.9 21.3 18.4C20.5 15.4 22 8.5 22 8.5Z" fill="#E5A93C"/>
+              <path d="M13 33.5H31" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark">ALAB</span>
           </a>
+          <button type="button" class="close-btn" aria-label="Close navigation menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
         </div>
 
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link active" data-nav-link>Home</a>
+          </li>
+          <li class="navbar-item">
+            <a href="#menu" class="navbar-link" data-nav-link>Menus</a>
+          </li>
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link" data-nav-link>Our Story</a>
+          </li>
+          <li class="navbar-item">
+            <a href="#chefs" class="navbar-link" data-nav-link>Chefs</a>
+          </li>
+          <li class="navbar-item">
+            <a href="#events" class="navbar-link" data-nav-link>Events</a>
+          </li>
+        </ul>
+
+        <div class="navbar-drawer-meta">
+          <p class="info-label">Visit Makati Dining Room</p>
+          <button type="button" class="drawer-link" data-open-location data-nav-close>
+            142 Paseo de Roxas, Legazpi Village, Makati
+          </button>
+          <p>Open Daily · 11:30 AM – 10:30 PM</p>
+          <a href="tel:+63285550194" class="drawer-link mono-num">+63 2 8555 0194</a>
+          <a href="mailto:reservations@alabmanila.ph" class="drawer-link">reservations@alabmanila.ph</a>
+          <a href="#reservation" class="btn btn-primary" data-nav-link>Book A Table</a>
+        </div>
       </nav>
 
-      <a href="#" class="btn btn-secondary">
-        <span class="text text-1">Find A Table</span>
-
-        <span class="text text-2" aria-hidden="true">Find A Table</span>
-      </a>
-
-      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
-        <span class="line line-1"></span>
-        <span class="line line-2"></span>
-        <span class="line line-3"></span>
-      </button>
+      <div class="header-actions">
+        <a href="#reservation" class="btn btn-primary btn-sm header-cta" data-book-scroll>Book A Table</a>
+        <button type="button" class="nav-open-btn" aria-label="Open navigation menu" data-nav-toggler>
+          <ion-icon name="menu-outline" aria-hidden="true" style="font-size: 2.2rem;"></ion-icon>
+        </button>
+      </div>
 
       <div class="overlay" data-nav-toggler data-overlay></div>
-
     </div>
   </header>
 
-
-
-
-
   <main>
-    <article>
-
-      <!-- 
-        - #HERO
-      -->
-
-      <section class="hero text-center" aria-label="home" id="home">
-
-        <ul class="hero-slider" data-hero-slider>
-
-          <li class="slider-item active" data-hero-slider-item>
-
-            <div class="slider-bg">
-              <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="" class="img-cover">
-            </div>
-
-            <p class="label-2 section-subtitle slider-reveal">Tradational & Hygine</p>
-
-            <h1 class="display-1 hero-title slider-reveal">
-              For the love of <br>
-              delicious food
-            </h1>
-
-            <p class="body-2 hero-text slider-reveal">
-              Come with family & feel the joy of mouthwatering food
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-label="Featured Dining Showcase">
+      <ul class="hero-slider" data-hero-slider>
+        <li class="slider-item active" data-hero-slider-item>
+          <div class="slider-bg">
+            <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="Wood-fired Filipino dishes plated over warm stone" class="img-cover" referrerpolicy="no-referrer">
+          </div>
+          <div class="hero-content">
+            <p class="section-kicker">Makati Hearth · Legazpi Village</p>
+            <h1 class="display-1 hero-title">Fire-Kissed Filipino Heritage</h1>
+            <p class="body-1 hero-text">
+              Heirloom harvests from Luzon to Mindanao, seared over glowing sampaloc embers and served around a warm contemporary table.
             </p>
+            <div class="hero-cta-group">
+              <a href="#menu" class="btn btn-primary" data-hero-filter="all">Explore Seasonal Menu</a>
+              <a href="#reservation" class="btn btn-outline" data-book-scroll>Reserve A Table</a>
+            </div>
+          </div>
+        </li>
 
-            <a href="#" class="btn btn-primary slider-reveal">
-              <span class="text text-1">View Our Menu</span>
+        <li class="slider-item" data-hero-slider-item>
+          <div class="slider-bg">
+            <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="Artisan coastal kinilaw and small plates" class="img-cover" referrerpolicy="no-referrer">
+          </div>
+          <div class="hero-content">
+            <p class="section-kicker">Coastal &amp; Harvest Kitchen</p>
+            <h1 class="display-1 hero-title">Flavors Shaped by the Archipelago</h1>
+            <p class="body-1 hero-text">
+              Line-caught Visayan seafood cured in Negros cane vinegar, paired with fermented sauces and wild mountain greens.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#menu" class="btn btn-primary" data-hero-filter="Starters & Kinilaw">View Starters &amp; Kinilaw</a>
+              <a href="#reservation" class="btn btn-outline" data-book-scroll>Reserve A Table</a>
+            </div>
+          </div>
+        </li>
 
-              <span class="text text-2" aria-hidden="true">View Our Menu</span>
-            </a>
+        <li class="slider-item" data-hero-slider-item>
+          <div class="slider-bg">
+            <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="Warm twilight cocktails and dining room service" class="img-cover" referrerpolicy="no-referrer">
+          </div>
+          <div class="hero-content">
+            <p class="section-kicker">Barako Cellar &amp; Tasting Bar</p>
+            <h1 class="display-1 hero-title">Every Ember Tells a Story</h1>
+            <p class="body-1 hero-text">
+              Small-batch Quezon lambanog highballs, Batangas liberica infusions, and multi-course dinners curated for Manila evenings.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#menu" class="btn btn-primary" data-hero-filter="Drinks & Desserts">View Drinks &amp; Desserts</a>
+              <a href="#reservation" class="btn btn-outline" data-book-scroll>Reserve A Table</a>
+            </div>
+          </div>
+        </li>
+      </ul>
 
+      <button type="button" class="slider-btn prev" aria-label="Previous slide" data-prev-btn>
+        <ion-icon name="chevron-back-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <button type="button" class="slider-btn next" aria-label="Next slide" data-next-btn>
+        <ion-icon name="chevron-forward-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="hero-controls" role="tablist" aria-label="Hero slides">
+        <button type="button" class="hero-dot active" aria-label="Slide 1" aria-selected="true" data-slide-to="0"></button>
+        <button type="button" class="hero-dot" aria-label="Slide 2" aria-selected="false" data-slide-to="1"></button>
+        <button type="button" class="hero-dot" aria-label="Slide 3" aria-selected="false" data-slide-to="2"></button>
+      </div>
+
+      <a href="#reservation" class="hero-quick-book" data-book-scroll>
+        <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+        <span>Book A Table</span>
+      </a>
+    </section>
+
+    <!-- Culinary Experiences -->
+    <section class="section section-basalt text-center" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <p class="section-kicker">Three Ways to Dine</p>
+        <h2 class="headline-1" id="services-heading">Crafted Around the Open Fire</h2>
+        <p class="body-2 section-lead">
+          From bright midday rice bowls to late-evening charcoal tastings and botanical cocktails, select an experience to jump straight to that menu.
+        </p>
+
+        <ul class="service-grid">
+          <li>
+            <article class="service-card">
+              <a href="#menu" class="card-banner img-holder" style="--width: 4; --height: 3;" data-filter-jump="Merienda & Rice">
+                <img src="./assets/images/service-1.jpg" width="480" height="360" loading="lazy" alt="Midday hearth lunch and heirloom rice plates" class="img-cover" referrerpolicy="no-referrer">
+              </a>
+              <div class="card-body">
+                <span class="card-kicker">11:30 AM – 3:00 PM</span>
+                <h3 class="title-2">Midday Hearth &amp; Rice</h3>
+                <p class="card-desc">Tinawon heirloom rice bowls, wild mushroom adobo glazes, and midday plates built for business lunches in Makati.</p>
+                <a href="#menu" class="btn-text" data-filter-jump="Merienda & Rice">
+                  <span>View Merienda &amp; Rice</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </div>
+            </article>
           </li>
 
-          <li class="slider-item" data-hero-slider-item>
-
-            <div class="slider-bg">
-              <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="" class="img-cover">
-            </div>
-
-            <p class="label-2 section-subtitle slider-reveal">delightful experience</p>
-
-            <h1 class="display-1 hero-title slider-reveal">
-              Flavors Inspired by <br>
-              the Seasons
-            </h1>
-
-            <p class="body-2 hero-text slider-reveal">
-              Come with family & feel the joy of mouthwatering food
-            </p>
-
-            <a href="#" class="btn btn-primary slider-reveal">
-              <span class="text text-1">View Our Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View Our Menu</span>
-            </a>
-
+          <li>
+            <article class="service-card">
+              <a href="#menu" class="card-banner img-holder" style="--width: 4; --height: 3;" data-filter-jump="Starters & Kinilaw">
+                <img src="./assets/images/service-2.jpg" width="480" height="360" loading="lazy" alt="Coastal kinilaw and small plates" class="img-cover" referrerpolicy="no-referrer">
+              </a>
+              <div class="card-body">
+                <span class="card-kicker">All-Day Raw &amp; Crisp</span>
+                <h3 class="title-2">Kinilaw &amp; Small Plates</h3>
+                <p class="card-desc">Day-boat tanigue cured in aged cane vinegar, Laguna kesong puti croquettes, and crisp orchard salads.</p>
+                <a href="#menu" class="btn-text" data-filter-jump="Starters & Kinilaw">
+                  <span>View Starters</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </div>
+            </article>
           </li>
 
-          <li class="slider-item" data-hero-slider-item>
+          <li>
+            <article class="service-card">
+              <a href="#menu" class="card-banner img-holder" style="--width: 4; --height: 3;" data-filter-jump="Drinks & Desserts">
+                <img src="./assets/images/service-3.jpg" width="480" height="360" loading="lazy" alt="Craft lambanog cocktails and Davao cacao desserts" class="img-cover" referrerpolicy="no-referrer">
+              </a>
+              <div class="card-body">
+                <span class="card-kicker">Evening Bar &amp; Cacao</span>
+                <h3 class="title-2">Barako Bar &amp; Sweets</h3>
+                <p class="card-desc">Quezon lambanog highballs, Batangas liberica espresso cocktails, and single-origin Davao tablea pastries.</p>
+                <a href="#menu" class="btn-text" data-filter-jump="Drinks & Desserts">
+                  <span>View Drinks &amp; Desserts</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-            <div class="slider-bg">
-              <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="" class="img-cover">
+    <!-- Our Story / About -->
+    <section class="section section-obsidian" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-content">
+          <p class="section-kicker section-kicker-left">Our Story</p>
+          <h2 class="headline-1" id="about-heading">Rooted in Filipino Wood Fire &amp; Pantry</h2>
+          <p class="body-2 about-story-copy">
+            Born in Legazpi Village in 2018, Alab reimagines traditional palayok slow-cooking and backyard inihaw through precision open-flame cookery. We partner directly with small-boat fishers in Palawan, cacao growers in Davao, and heirloom rice cooperatives across the Cordilleras.
+          </p>
+
+          <div class="about-metrics">
+            <div>
+              <p class="about-metric-val mono-num">24+</p>
+              <p class="about-metric-label">Partner Farms &amp; Co-ops</p>
+            </div>
+            <div>
+              <p class="about-metric-val mono-num">100%</p>
+              <p class="about-metric-label">Sampaloc &amp; Mango Wood Fire</p>
+            </div>
+            <div>
+              <p class="about-metric-val mono-num">8 yrs</p>
+              <p class="about-metric-label">Serving Makati &amp; Manila</p>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-primary" data-open-story>Read Full Story</button>
+            <a href="tel:+639178420194" class="btn-text mono-num">
+              <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+              <span>+63 917 842 0194</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <figure class="about-main-frame img-holder" style="--width: 4; --height: 3;">
+            <img src="./assets/images/alab-dining-room.jpg" width="800" height="600" loading="lazy" alt="Alab Makati dining room with volcanic stone walls and open hearth" class="img-cover" referrerpolicy="no-referrer">
+          </figure>
+          <div class="about-sub-row">
+            <figure class="about-secondary-frame img-holder" style="--width: 16; --height: 9;">
+              <img src="./assets/images/about-abs-image.jpg" width="500" height="280" loading="lazy" alt="Chef tending live hearth embers in the Alab kitchen" class="img-cover" referrerpolicy="no-referrer">
+            </figure>
+            <div class="heritage-seal" aria-label="Makati Est. 2018 Heritage Seal">
+              <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <circle cx="60" cy="60" r="54" stroke="#E5A93C" stroke-width="1" stroke-dasharray="4 4"/>
+                <circle cx="60" cy="60" r="36" stroke="rgba(245,242,235,0.22)" stroke-width="1"/>
+                <defs>
+                  <path id="sealPath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/>
+                </defs>
+                <text fill="#E5A93C" font-size="8.6" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" letter-spacing="2.4">
+                  <textPath href="#sealPath" textLength="266" lengthAdjust="spacing">ALAB MANILA · EST. 2018 · MAKATI ·</textPath>
+                </text>
+                <path d="M60 44C60 44 67 51 67 58.5C67 62.6 63.9 66 60 66C56.1 66 53 62.6 53 58.5C53 55.3 54.8 52.3 56.7 50.3C56.4 53 57.7 54.8 59.3 55.4C58.5 52 60 44 60 44Z" fill="#E5A93C"/>
+                <path d="M51 72H69" stroke="#F5F2EB" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed 50/50 Special Dish -->
+    <section class="special-dish" id="special" aria-labelledby="special-heading">
+      <div class="special-dish-banner">
+        <img src="./assets/images/special-dish-banner.jpg" width="940" height="900" loading="lazy" alt="Charcoal-roasted Visayan slipper lobster with smoked aligue tortellini" class="img-cover" referrerpolicy="no-referrer">
+      </div>
+      <div class="special-dish-content">
+        <div class="special-dish-inner">
+          <p class="section-kicker section-kicker-left">Chef's Nightly Feature</p>
+          <h2 class="headline-1" id="special-heading">Visayan Lobster &amp; Smoked Aligue Tortellini</h2>
+          <p class="body-2" style="color: var(--text-pewter);">
+            Hand-folded egg pasta stuffed with sweet Negros slipper lobster, glazed in roasted crab fat emulsion, calamansi brown butter, and toasted garlic crisps. Limited to 18 portions each evening.
+          </p>
+          <div class="special-dish-pricing mono-num">
+            <del>₱2,450</del>
+            <span class="price-now">₱1,950</span>
+          </div>
+          <div class="hero-cta-group" style="justify-content: flex-start;">
+            <button type="button" class="btn btn-primary" data-reserve-dish="Visayan Lobster & Smoked Aligue Tortellini">Reserve With This Dish</button>
+            <a href="#menu" class="btn btn-outline">View Full Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu -->
+    <section class="section section-obsidian" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="menu-header text-center">
+          <div>
+            <p class="section-kicker">Seasonal Selections</p>
+            <h2 class="headline-1" id="menu-heading">The Alab Menu</h2>
+            <p class="body-2 section-lead">
+              Filter by course, dietary preference, or search ingredients. Select any dish to inspect provenance, pairing notes, or save it to your favorites.
+            </p>
+          </div>
+
+          <div class="menu-controls" aria-label="Menu Filters">
+            <div class="menu-filter-row" role="tablist" aria-label="Menu Categories" data-category-tabs>
+              <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-category="all">All Courses</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Starters & Kinilaw">Starters &amp; Kinilaw</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Wood-Fire Mains">Wood-Fire Mains</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Merienda & Rice">Merienda &amp; Rice</button>
+              <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Drinks & Desserts">Drinks &amp; Desserts</button>
             </div>
 
-            <p class="label-2 section-subtitle slider-reveal">amazing & delicious</p>
+            <div class="menu-subbar">
+              <div class="menu-dietary-row" aria-label="Dietary and saved filters">
+                <button type="button" class="diet-btn active" data-diet="all">All Styles</button>
+                <button type="button" class="diet-btn" data-diet="signature">Signatures</button>
+                <button type="button" class="diet-btn" data-diet="seafood">Seafood</button>
+                <button type="button" class="diet-btn" data-diet="vegetarian">Vegetarian</button>
+                <button type="button" class="diet-btn" data-diet="favorites">Saved (<span data-fav-count>0</span>)</button>
+              </div>
 
-            <h1 class="display-1 hero-title slider-reveal">
-              Where every flavor <br>
-              tells a story
-            </h1>
+              <div class="menu-search-wrap">
+                <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+                <input type="search" class="menu-search-input" placeholder="Search dishes or ingredients..." aria-label="Search menu dishes" data-menu-search>
+                <button type="button" class="menu-search-clear" aria-label="Clear search" data-search-clear hidden>
+                  <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
 
-            <p class="body-2 hero-text slider-reveal">
-              Come with family & feel the joy of mouthwatering food
-            </p>
-
-            <a href="#" class="btn btn-primary slider-reveal">
-              <span class="text text-1">View Our Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View Our Menu</span>
-            </a>
-
-          </li>
-
+        <ul class="menu-grid" data-menu-grid aria-live="polite">
+          <!-- Populated dynamically by script.js -->
         </ul>
 
-        <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
-          <ion-icon name="chevron-back"></ion-icon>
-        </button>
-
-        <button class="slider-btn next" aria-label="slide to next" data-next-btn>
-          <ion-icon name="chevron-forward"></ion-icon>
-        </button>
-
-        <a href="#" class="hero-btn has-after">
-          <img src="./assets/images/hero-icon.png" width="48" height="48" alt="booking icon">
-
-          <span class="label-2 text-center span">Book A Table</span>
-        </a>
-
-      </section>
-
-
-
-
-
-      <!-- 
-        - #SERVICE
-      -->
-
-      <section class="section service bg-black-10 text-center" aria-label="service">
-        <div class="container">
-
-          <p class="section-subtitle label-2">Flavors For Royalty</p>
-
-          <h2 class="headline-1 section-title">We Offer Top Notch</h2>
-
-          <p class="section-text">
-            Lorem Ipsum is simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys
-            standard dummy text ever.
+        <div class="menu-footer-note">
+          <p class="body-3" style="color: var(--text-pewter);">
+            Prices are in Philippine Pesos (<span class="mono-num">₱</span>) inclusive of VAT · Weekend Hearth Tasting served Friday–Sunday, <span class="mono-num" style="color: var(--accent-amber);">6:00 PM – 9:30 PM</span>.
           </p>
-
-          <ul class="grid-list">
-
-            <li>
-              <div class="service-card">
-
-                <a href="#" class="has-before hover:shine">
-                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
-                    <img src="./assets/images/service-1.jpg" width="285" height="336" loading="lazy" alt="Breakfast"
-                      class="img-cover">
-                  </figure>
-                </a>
-
-                <div class="card-content">
-
-                  <h3 class="title-4 card-title">
-                    <a href="#">Breakfast</a>
-                  </h3>
-
-                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="service-card">
-
-                <a href="#" class="has-before hover:shine">
-                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
-                    <img src="./assets/images/service-2.jpg" width="285" height="336" loading="lazy" alt="Appetizers"
-                      class="img-cover">
-                  </figure>
-                </a>
-
-                <div class="card-content">
-
-                  <h3 class="title-4 card-title">
-                    <a href="#">Appetizers</a>
-                  </h3>
-
-                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="service-card">
-
-                <a href="#" class="has-before hover:shine">
-                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
-                    <img src="./assets/images/service-3.jpg" width="285" height="336" loading="lazy" alt="Drinks"
-                      class="img-cover">
-                  </figure>
-                </a>
-
-                <div class="card-content">
-
-                  <h3 class="title-4 card-title">
-                    <a href="#">Drinks</a>
-                  </h3>
-
-                  <a href="#" class="btn-text hover-underline label-2">View Menu</a>
-
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-          <img src="./assets/images/shape-1.png" width="246" height="412" loading="lazy" alt="shape"
-            class="shape shape-1 move-anim">
-          <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape"
-            class="shape shape-2 move-anim">
-
+          <button type="button" class="btn btn-outline btn-sm" data-toggle-menu-view>Show Featured Six</button>
         </div>
-      </section>
+      </div>
+    </section>
 
+    <!-- Culinary Team / Chefs -->
+    <section class="section section-basalt text-center" id="chefs" aria-labelledby="chefs-heading">
+      <div class="container">
+        <p class="section-kicker">Culinary Leadership</p>
+        <h2 class="headline-1" id="chefs-heading">The Hands Behind the Hearth</h2>
+        <p class="body-2 section-lead">
+          Led by Filipino chefs who honed their craft across regional kitchens before returning to Legazpi Village to celebrate local fire and fermentation.
+        </p>
 
+        <ul class="chefs-grid">
+          <li>
+            <article class="chef-card">
+              <figure class="chef-portrait">
+                <img src="./assets/images/chef-mateo.jpg" width="450" height="600" loading="lazy" alt="Executive Chef Mateo Pangilinan in the Alab kitchen" referrerpolicy="no-referrer">
+              </figure>
+              <div class="chef-body">
+                <span class="chef-role">Executive Chef &amp; Founder</span>
+                <h3 class="title-2">Chef Mateo Pangilinan</h3>
+                <p class="chef-bio">Born in Pampanga, Mateo oversees Alab's open-hearth tasting progression and direct-farm sourcing partnerships across Luzon.</p>
+                <button type="button" class="btn-text" data-open-chef="mateo">
+                  <span>View Chef Profile</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </button>
+              </div>
+            </article>
+          </li>
 
+          <li>
+            <article class="chef-card">
+              <figure class="chef-portrait">
+                <img src="./assets/images/chef-bianca.jpg" width="450" height="600" loading="lazy" alt="Pastry and Fermentation Lead Chef Bianca Magpantay" referrerpolicy="no-referrer">
+              </figure>
+              <div class="chef-body">
+                <span class="chef-role">Pastry &amp; Fermentation Lead</span>
+                <h3 class="title-2">Chef Bianca Magpantay</h3>
+                <p class="chef-bio">Specializes in single-origin Davao cacao desserts, house-cultured mango vinegars, and native rice koji glazes.</p>
+                <button type="button" class="btn-text" data-open-chef="bianca">
+                  <span>View Chef Profile</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </button>
+              </div>
+            </article>
+          </li>
 
+          <li>
+            <article class="chef-card">
+              <figure class="chef-portrait">
+                <img src="./assets/images/chef-rafael.jpg" width="450" height="600" loading="lazy" alt="Head Grill Master Chef Rafael Katigbak tending live embers" referrerpolicy="no-referrer">
+              </figure>
+              <div class="chef-body">
+                <span class="chef-role">Wood-Fire &amp; Grill Master</span>
+                <h3 class="title-2">Chef Rafael Katigbak</h3>
+                <p class="chef-bio">Commands the 3-meter sampaloc and mango-wood hearth, balancing ember temperature for whole coastal fish and aged short ribs.</p>
+                <button type="button" class="btn-text" data-open-chef="rafael">
+                  <span>View Chef Profile</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </button>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-      <!-- 
-        - #ABOUT
-      -->
-
-      <section class="section about text-center" aria-labelledby="about-label" id="about">
-        <div class="container">
-
-          <div class="about-content">
-
-            <p class="label-2 section-subtitle" id="about-label">Our Story</p>
-
-            <h2 class="headline-1 section-title">Every Fla vor Tells a Story</h2>
-
-            <p class="section-text">
-              Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the
-              industrys standard dummy text ever since the when an unknown printer took a galley of type and scrambled
-              it to make a type specimen book It has survived not only five centuries, but also the leap into.
-            </p>
-
-            <div class="contact-label">Book Through Call</div>
-
-            <a href="tel:+804001234567" class="body-1 contact-number hover-underline">+80 (400) 123 4567</a>
-
-            <a href="#" class="btn btn-primary">
-              <span class="text text-1">Read More</span>
-
-              <span class="text text-2" aria-hidden="true">Read More</span>
-            </a>
-
-          </div>
-
-          <figure class="about-banner">
-
-            <img src="./assets/images/about-banner.jpg" width="570" height="570" loading="lazy" alt="about banner"
-              class="w-100" data-parallax-item data-parallax-speed="1">
-
-            <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
-              <img src="./assets/images/about-abs-image.jpg" width="285" height="285" loading="lazy" alt=""
-                class="w-100">
-            </div>
-
-            <div class="abs-img abs-img-2 has-before">
-              <img src="./assets/images/badge-2.png" width="133" height="134" loading="lazy" alt="">
-            </div>
-
-          </figure>
-
-          <img src="./assets/images/shape-3.png" width="197" height="194" loading="lazy" alt="" class="shape">
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #SPECIAL DISH
-      -->
-
-      <section class="special-dish text-center" aria-labelledby="dish-label">
-
-        <div class="special-dish-banner">
-          <img src="./assets/images/special-dish-banner.jpg" width="940" height="900" loading="lazy" alt="special dish"
-            class="img-cover">
+    <!-- Guest Testimonials -->
+    <section class="section testi text-center" style="background-image: url('./assets/images/testimonial-bg.jpg');" id="testimonials" aria-label="Guest Testimonials">
+      <div class="container">
+        <p class="section-kicker">Guest Perspectives</p>
+        <div class="testi-quote-mark" aria-hidden="true">“</div>
+        <blockquote class="testi-quote" data-testi-quote>
+          The wood-fired kare-kare and kilawin na tanigue balance smoke, acidity, and warmth better than any dining room in Makati today.
+        </blockquote>
+        <div class="testi-author">
+          <p class="testi-name" data-testi-name>Clarisse Villanueva</p>
+          <p class="testi-role" data-testi-role>Culinary &amp; Travel Editor · Manila</p>
         </div>
 
-        <div class="special-dish-content bg-black-10">
-          <div class="container">
-
-            <img src="./assets/images/badge-1.png" width="28" height="41" loading="lazy" alt="badge" class="abs-img">
-
-            <p class="section-subtitle label-2">Special Dish</p>
-
-            <h2 class="headline-1 section-title">Lobster Tortellini</h2>
-
-            <p class="section-text">
-              Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the
-              industrys standard dummy text ever since the when an unknown printer took a galley of type.
-            </p>
-
-            <div class="wrapper">
-              <del class="del body-3">$40.00</del>
-
-              <span class="span body-1">$20.00</span>
-            </div>
-
-            <a href="#" class="btn btn-primary">
-              <span class="text text-1">View All Menu</span>
-
-              <span class="text text-2" aria-hidden="true">View All Menu</span>
-            </a>
-
-          </div>
+        <div class="testi-nav" role="tablist" aria-label="Switch guest reviews">
+          <button type="button" class="testi-tab active" data-testi-idx="0">01 · Clarisse V.</button>
+          <button type="button" class="testi-tab" data-testi-idx="1">02 · Lorenzo B.</button>
+          <button type="button" class="testi-tab" data-testi-idx="2">03 · Marisol S.</button>
         </div>
-
-        <img src="./assets/images/shape-4.png" width="179" height="359" loading="lazy" alt="" class="shape shape-1">
-
-        <img src="./assets/images/shape-9.png" width="351" height="462" loading="lazy" alt="" class="shape shape-2">
-
-      </section>
-
-
-
-
-
-      <!-- 
-        - #MENU
-      -->
-
-      <section class="section menu" aria-label="menu-label" id="menu">
-        <div class="container">
-
-          <p class="section-subtitle text-center label-2">Special Selection</p>
-
-          <h2 class="headline-1 section-title text-center">Delicious Menu</h2>
-
-          <ul class="grid-list">
-
-            <li>
-              <div class="menu-card hover:card">
-
-                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Greek Salad"
-                    class="img-cover">
-                </figure>
-
-                <div>
-
-                  <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Greek Salad</a>
-                    </h3>
-
-                    <span class="badge label-1">Seasonal</span>
-
-                    <span class="span title-2">$25.50</span>
-                  </div>
-
-                  <p class="card-text label-1">
-                    Tomatoes, green bell pepper, sliced cucumber onion, olives, and feta cheese.
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="menu-card hover:card">
-
-                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Lasagne"
-                    class="img-cover">
-                </figure>
-
-                <div>
-
-                  <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Lasagne</a>
-                    </h3>
-
-                    <span class="span title-2">$40.00</span>
-                  </div>
-
-                  <p class="card-text label-1">
-                    Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="menu-card hover:card">
-
-                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Butternut Pumpkin"
-                    class="img-cover">
-                </figure>
-
-                <div>
-
-                  <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Butternut Pumpkin</a>
-                    </h3>
-
-                    <span class="span title-2">$10.00</span>
-                  </div>
-
-                  <p class="card-text label-1">
-                    Typesetting industry lorem Lorem Ipsum is simply dummy text of the priand.
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="menu-card hover:card">
-
-                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Tokusen Wagyu"
-                    class="img-cover">
-                </figure>
-
-                <div>
-
-                  <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Tokusen Wagyu</a>
-                    </h3>
-
-                    <span class="badge label-1">New</span>
-
-                    <span class="span title-2">$39.00</span>
-                  </div>
-
-                  <p class="card-text label-1">
-                    Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices.
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="menu-card hover:card">
-
-                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Olivas Rellenas"
-                    class="img-cover">
-                </figure>
-
-                <div>
-
-                  <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Olivas Rellenas</a>
-                    </h3>
-
-                    <span class="span title-2">$25.00</span>
-                  </div>
-
-                  <p class="card-text label-1">
-                    Avocados with crab meat, red onion, crab salad stuffed red bell pepper and green bell pepper.
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="menu-card hover:card">
-
-                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
-                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Opu Fish"
-                    class="img-cover">
-                </figure>
-
-                <div>
-
-                  <div class="title-wrapper">
-                    <h3 class="title-3">
-                      <a href="#" class="card-title">Opu Fish</a>
-                    </h3>
-
-                    <span class="span title-2">$49.00</span>
-                  </div>
-
-                  <p class="card-text label-1">
-                    Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices
-                  </p>
-
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-          <p class="menu-text text-center">
-            During winter daily from <span class="span">7:00 pm</span> to <span class="span">9:00 pm</span>
-          </p>
-
-          <a href="#" class="btn btn-primary">
-            <span class="text text-1">View All Menu</span>
-
-            <span class="text text-2" aria-hidden="true">View All Menu</span>
-          </a>
-
-          <img src="./assets/images/shape-5.png" width="921" height="1036" loading="lazy" alt="shape"
-            class="shape shape-2 move-anim">
-          <img src="./assets/images/shape-6.png" width="343" height="345" loading="lazy" alt="shape"
-            class="shape shape-3 move-anim">
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #TESTIMONIALS
-      -->
-
-      <section class="section testi text-center has-bg-image"
-        style="background-image: url('./assets/images/testimonial-bg.jpg')" aria-label="testimonials">
-        <div class="container">
-
-          <div class="quote">”</div>
-
-          <p class="headline-2 testi-text">
-            I wanted to thank you for inviting me down for that amazing dinner the other night. The food was
-            extraordinary.
-          </p>
-
-          <div class="wrapper">
-            <div class="separator"></div>
-            <div class="separator"></div>
-            <div class="separator"></div>
-          </div>
-
-          <div class="profile">
-            <img src="./assets/images/testi-avatar.jpg" width="100" height="100" loading="lazy" alt="Sam Jhonson"
-              class="img">
-
-            <p class="label-2 profile-name">Sam Jhonson</p>
-          </div>
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #RESERVATION
-      -->
-
-      <section class="reservation">
-        <div class="container">
-
-          <div class="form reservation-form bg-black-10">
-
-            <form action="" class="form-left">
-
-              <h2 class="headline-1 text-center">Online Reservation</h2>
-
-              <p class="form-text text-center">
-                Booking request <a href="tel:+88123123456" class="link">+88-123-123456</a>
-                or fill out the order form
+      </div>
+    </section>
+
+    <!-- Online Reservation & Local Persistence -->
+    <section class="section section-obsidian" id="reservation" aria-labelledby="reservation-heading">
+      <div class="container">
+        <div class="reservation-shell">
+          <form class="form-left" data-reservation-form novalidate>
+            <div>
+              <p class="section-kicker section-kicker-left">Table Reservations</p>
+              <h2 class="headline-1" id="reservation-heading">Book Your Table</h2>
+              <p class="body-2" style="color: var(--text-pewter); margin-top: 8px;">
+                Instant confirmation stored directly in your browser, or call our Makati host stand at
+                <a href="tel:+63285550194" class="mono-num" style="display: inline; color: var(--accent-amber);">+63 2 8555 0194</a>.
               </p>
-
-              <div class="input-wrapper">
-                <input type="text" name="name" placeholder="Your Name" autocomplete="off" class="input-field">
-
-                <input type="tel" name="phone" placeholder="Phone Number" autocomplete="off" class="input-field">
-              </div>
-
-              <div class="input-wrapper">
-
-                <div class="icon-wrapper">
-                  <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
-
-                  <select name="person" class="input-field">
-                    <option value="1-person">1 Person</option>
-                    <option value="2-person">2 Person</option>
-                    <option value="3-person">3 Person</option>
-                    <option value="4-person">4 Person</option>
-                    <option value="5-person">5 Person</option>
-                    <option value="6-person">6 Person</option>
-                    <option value="7-person">7 Person</option>
-                  </select>
-
-                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
-                </div>
-
-                <div class="icon-wrapper">
-                  <ion-icon name="calendar-clear-outline" aria-hidden="true"></ion-icon>
-
-                  <input type="date" name="reservation-date" class="input-field">
-
-                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
-                </div>
-
-                <div class="icon-wrapper">
-                  <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
-
-                  <select name="person" class="input-field">
-                    <option value="08:00am">08 : 00 am</option>
-                    <option value="09:00am">09 : 00 am</option>
-                    <option value="010:00am">10 : 00 am</option>
-                    <option value="011:00am">11 : 00 am</option>
-                    <option value="012:00am">12 : 00 am</option>
-                    <option value="01:00pm">01 : 00 pm</option>
-                    <option value="02:00pm">02 : 00 pm</option>
-                    <option value="03:00pm">03 : 00 pm</option>
-                    <option value="04:00pm">04 : 00 pm</option>
-                    <option value="05:00pm">05 : 00 pm</option>
-                    <option value="06:00pm">06 : 00 pm</option>
-                    <option value="07:00pm">07 : 00 pm</option>
-                    <option value="08:00pm">08 : 00 pm</option>
-                    <option value="09:00pm">09 : 00 pm</option>
-                    <option value="10:00pm">10 : 00 pm</option>
-                  </select>
-
-                  <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
-                </div>
-
-              </div>
-
-              <textarea name="message" placeholder="Message" autocomplete="off" class="input-field"></textarea>
-
-              <button type="submit" class="btn btn-secondary">
-                <span class="text text-1">Book A Table</span>
-
-                <span class="text text-2" aria-hidden="true">Book A Table</span>
-              </button>
-
-            </form>
-
-            <div class="form-right text-center" style="background-image: url('./assets/images/form-pattern.png')">
-
-              <h2 class="headline-1 text-center">Contact Us</h2>
-
-              <p class="contact-label">Booking Request</p>
-
-              <a href="tel:+88123123456" class="body-1 contact-number hover-underline">+88-123-123456</a>
-
-              <div class="separator"></div>
-
-              <p class="contact-label">Location</p>
-
-              <address class="body-4">
-                Restaurant St, Delicious City, <br>
-                London 9578, UK
-              </address>
-
-              <p class="contact-label">Lunch Time</p>
-
-              <p class="body-4">
-                Monday to Sunday <br>
-                11.00 am - 2.30pm
-              </p>
-
-              <p class="contact-label">Dinner Time</p>
-
-              <p class="body-4">
-                Monday to Sunday <br>
-                05.00 pm - 10.00pm
-              </p>
-
             </div>
 
-          </div>
+            <div class="status-banner" data-res-status role="status" aria-live="polite"></div>
 
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #FEATURES
-      -->
-
-      <section class="section features text-center" aria-label="features">
-        <div class="container">
-
-          <p class="section-subtitle label-2">Why Choose Us</p>
-
-          <h2 class="headline-1 section-title">Our Strength</h2>
-
-          <ul class="grid-list">
-
-            <li class="feature-item">
-              <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-1.png" width="100" height="80" loading="lazy" alt="icon">
-                </div>
-
-                <h3 class="title-2 card-title">Hygienic Food</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label class="field-label" for="res-name">Full Name *</label>
+                <input type="text" id="res-name" name="name" class="input-field" placeholder="e.g. Marco Antonio Reyes" autocomplete="name" required>
+                <span class="field-error" data-error-for="name"></span>
               </div>
-            </li>
 
-            <li class="feature-item">
-              <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
-                </div>
-
-                <h3 class="title-2 card-title">Fresh Environment</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
+              <div class="field-group">
+                <label class="field-label" for="res-phone">Philippine Mobile / Landline *</label>
+                <input type="tel" id="res-phone" name="phone" class="input-field mono-num" placeholder="e.g. +63 917 842 0194" autocomplete="tel" required>
+                <span class="field-error" data-error-for="phone"></span>
               </div>
-            </li>
-
-            <li class="feature-item">
-              <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-3.png" width="100" height="80" loading="lazy" alt="icon">
-                </div>
-
-                <h3 class="title-2 card-title">Skilled Chefs</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
-              </div>
-            </li>
-
-            <li class="feature-item">
-              <div class="feature-card">
-
-                <div class="card-icon">
-                  <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icon">
-                </div>
-
-                <h3 class="title-2 card-title">Event & Party</h3>
-
-                <p class="label-1 card-text">Lorem Ipsum is simply dummy printing and typesetting.</p>
-
-              </div>
-            </li>
-
-          </ul>
-
-          <img src="./assets/images/shape-7.png" width="208" height="178" loading="lazy" alt="shape"
-            class="shape shape-1">
-
-          <img src="./assets/images/shape-8.png" width="120" height="115" loading="lazy" alt="shape"
-            class="shape shape-2">
-
-        </div>
-      </section>
-
-
-
-
-
-      <!-- 
-        - #EVENT
-      -->
-
-      <section class="section event bg-black-10" aria-label="event">
-        <div class="container">
-
-          <p class="section-subtitle label-2 text-center">Recent Updates</p>
-
-          <h2 class="section-title headline-1 text-center">Upcoming Event</h2>
-
-          <ul class="grid-list">
-
-            <li>
-              <div class="event-card has-before hover:shine">
-
-                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
-                  <img src="./assets/images/event-1.jpg" width="350" height="450" loading="lazy"
-                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
-
-                  <time class="publish-date label-2" datetime="2022-09-15">15/09/2022</time>
-                </div>
-
-                <div class="card-content">
-                  <p class="card-subtitle label-2 text-center">Food, Flavour</p>
-
-                  <h3 class="card-title title-2 text-center">
-                    Flavour so good you’ll try to eat with your eyes.
-                  </h3>
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="event-card has-before hover:shine">
-
-                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
-                  <img src="./assets/images/event-2.jpg" width="350" height="450" loading="lazy"
-                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
-
-                  <time class="publish-date label-2" datetime="2022-09-08">08/09/2022</time>
-                </div>
-
-                <div class="card-content">
-                  <p class="card-subtitle label-2 text-center">Healthy Food</p>
-
-                  <h3 class="card-title title-2 text-center">
-                    Flavour so good you’ll try to eat with your eyes.
-                  </h3>
-                </div>
-
-              </div>
-            </li>
-
-            <li>
-              <div class="event-card has-before hover:shine">
-
-                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
-                  <img src="./assets/images/event-3.jpg" width="350" height="450" loading="lazy"
-                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
-
-                  <time class="publish-date label-2" datetime="2022-09-03">03/09/2022</time>
-                </div>
-
-                <div class="card-content">
-                  <p class="card-subtitle label-2 text-center">Recipie</p>
-
-                  <h3 class="card-title title-2 text-center">
-                    Flavour so good you’ll try to eat with your eyes.
-                  </h3>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-          <a href="#" class="btn btn-primary">
-            <span class="text text-1">View Our Blog</span>
-
-            <span class="text text-2" aria-hidden="true">View Our Blog</span>
-          </a>
-
-        </div>
-      </section>
-
-    </article>
-  </main>
-
-
-
-
-
-  <!-- 
-    - #FOOTER
-  -->
-
-  <footer class="footer section has-bg-image text-center"
-    style="background-image: url('./assets/images/footer-bg.jpg')">
-    <div class="container">
-
-      <div class="footer-top grid-list">
-
-        <div class="footer-brand has-before has-after">
-
-          <a href="#" class="logo">
-            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="grilli home">
-          </a>
-
-          <address class="body-4">
-            Restaurant St, Delicious City, London 9578, UK
-          </address>
-
-          <a href="mailto:booking@grilli.com" class="body-4 contact-link">booking@grilli.com</a>
-
-          <a href="tel:+88123123456" class="body-4 contact-link">Booking Request : +88-123-123456</a>
-
-          <p class="body-4">
-            Open : 09:00 am - 01:00 pm
-          </p>
-
-          <div class="wrapper">
-            <div class="separator"></div>
-            <div class="separator"></div>
-            <div class="separator"></div>
-          </div>
-
-          <p class="title-1">Get News & Offers</p>
-
-          <p class="label-1">
-            Subscribe us & Get <span class="span">25% Off.</span>
-          </p>
-
-          <form action="" class="input-wrapper">
-            <div class="icon-wrapper">
-              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
-
-              <input type="email" name="email_address" placeholder="Your email" autocomplete="off" class="input-field">
             </div>
 
-            <button type="submit" class="btn btn-secondary">
-              <span class="text text-1">Subscribe</span>
+            <div class="form-grid-3">
+              <div class="field-group">
+                <label class="field-label" for="res-guests">Party Size</label>
+                <select id="res-guests" name="guests" class="input-field">
+                  <option value="1 Guest">1 Guest</option>
+                  <option value="2 Guests" selected>2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests</option>
+                  <option value="5 Guests">5 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8 Guests (Private Table)">8 Guests (Private)</option>
+                  <option value="10 Guests (Chef Counter)">10 Guests (Group)</option>
+                </select>
+              </div>
 
-              <span class="text text-2" aria-hidden="true">Subscribe</span>
-            </button>
+              <div class="field-group">
+                <label class="field-label" for="res-date">Preferred Date *</label>
+                <input type="date" id="res-date" name="date" class="input-field mono-num" required>
+                <span class="field-error" data-error-for="date"></span>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="res-time">Seating Time</label>
+                <select id="res-time" name="time" class="input-field mono-num">
+                  <option value="11:30 AM">11:30 AM · Lunch</option>
+                  <option value="12:30 PM">12:30 PM · Lunch</option>
+                  <option value="01:30 PM">01:30 PM · Lunch</option>
+                  <option value="05:30 PM">05:30 PM · Early Hearth</option>
+                  <option value="06:30 PM" selected>06:30 PM · Dinner</option>
+                  <option value="07:30 PM">07:30 PM · Dinner</option>
+                  <option value="08:30 PM">08:30 PM · Late Dinner</option>
+                  <option value="09:30 PM">09:30 PM · Supper</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label class="field-label" for="res-area">Seating Preference</label>
+                <select id="res-area" name="area" class="input-field">
+                  <option value="Main Hearth Dining Room">Main Hearth Dining Room</option>
+                  <option value="Chef's Open-Fire Counter">Chef's Open-Fire Counter</option>
+                  <option value="Legazpi Garden Courtyard">Legazpi Garden Courtyard</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="res-occasion">Occasion (Optional)</label>
+                <select id="res-occasion" name="occasion" class="input-field">
+                  <option value="Casual / Evening Dining">Casual / Evening Dining</option>
+                  <option value="Anniversary / Date Night">Anniversary / Date Night</option>
+                  <option value="Business Lunch / Dinner">Business Lunch / Dinner</option>
+                  <option value="Family Celebration">Family Celebration</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="res-notes">Dietary Notes or Special Dish Requests</label>
+              <textarea id="res-notes" name="notes" class="input-field" placeholder="Allergies, vegetarian requests, or pre-reserved dishes..."></textarea>
+            </div>
+
+            <div class="hero-cta-group" style="justify-content: flex-start; margin-top: 0;">
+              <button type="submit" class="btn btn-primary" data-res-submit>Confirm Reservation</button>
+              <button type="button" class="btn btn-ghost btn-sm" data-res-reset>Clear Form</button>
+            </div>
+
+            <div class="saved-bookings-panel" data-bookings-panel hidden>
+              <p class="info-label">Your Saved Reservations</p>
+              <div data-bookings-list style="display: grid; gap: 10px;"></div>
+            </div>
           </form>
 
+          <aside class="form-right" aria-label="Makati Contact and Operating Hours">
+            <h3 class="headline-2">Visit Alab Makati</h3>
+
+            <div class="info-block">
+              <span class="info-label">Direct Host Desk</span>
+              <a href="tel:+63285550194" class="info-phone hover-underline">+63 2 8555 0194</a>
+              <a href="tel:+639178420194" class="info-value mono-num hover-underline">+63 917 842 0194 (Mobile / Viber)</a>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Address</span>
+              <address class="info-value">
+                142 Paseo de Roxas, Legazpi Village,<br>
+                Makati, Metro Manila 1229, Philippines
+              </address>
+              <button type="button" class="btn-text" data-open-location style="margin-top: 4px;">
+                <span>View Landmarks &amp; Parking</span>
+                <ion-icon name="map-outline" aria-hidden="true"></ion-icon>
+              </button>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Lunch Service</span>
+              <p class="info-value">Monday – Sunday · <span class="mono-num">11:30 AM – 3:00 PM</span></p>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Dinner &amp; Tasting Bar</span>
+              <p class="info-value">Monday – Sunday · <span class="mono-num">5:30 PM – 10:30 PM</span></p>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Email</span>
+              <a href="mailto:reservations@alabmanila.ph" class="info-value hover-underline" style="color: var(--accent-amber);">reservations@alabmanila.ph</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culinary Pillars -->
+    <section class="section section-basalt text-center" aria-labelledby="pillars-heading">
+      <div class="container">
+        <p class="section-kicker">Why Dine With Us</p>
+        <h2 class="headline-1" id="pillars-heading">Our Kitchen Standards</h2>
+
+        <ul class="features-grid">
+          <li class="feature-card">
+            <span class="feature-num">01.</span>
+            <h3 class="title-3">Live Wood Hearth</h3>
+            <p>Every roast and grill finish uses seasoned sampaloc and mango wood coals—never gas burners or artificial smoke.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num">02.</span>
+            <h3 class="title-3">Archipelago Provenance</h3>
+            <p>Daily deliveries from line-caught Palawan boats, Batangas ranches, and highland Cordillera rice terraces.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num">03.</span>
+            <h3 class="title-3">In-House Fermentation</h3>
+            <p>Small-batch sukang Iloko infusions, rice koji glazes, and six-month aged bagoong crafted inside our cellar.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-num">04.</span>
+            <h3 class="title-3">Intimate Makati Hosting</h3>
+            <p>Complimentary valet along Paseo de Roxas and customizable private dining menus for up to 24 guests.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Upcoming Events & Journal -->
+    <section class="section section-obsidian" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="text-center">
+          <p class="section-kicker">Gatherings &amp; Tastings</p>
+          <h2 class="headline-1" id="events-heading">Upcoming Manila Events</h2>
+          <p class="body-2 section-lead">
+            Reserve a seat at our monthly regional collaboration dinners, coastal harvest nights, and coffee-smoke pairing workshops.
+          </p>
         </div>
 
-        <ul class="footer-list">
-
+        <ul class="events-grid">
           <li>
-            <a href="#" class="label-2 footer-link hover-underline">Home</a>
+            <article class="event-card">
+              <div class="event-banner">
+                <img src="./assets/images/event-1.jpg" width="480" height="360" loading="lazy" alt="Bicol Spice & Coconut Smoke Tasting Night" class="img-cover" referrerpolicy="no-referrer">
+                <time class="event-date mono-num" datetime="2026-12-19">19 DEC 2026</time>
+              </div>
+              <div class="event-body">
+                <span class="event-category">Regional Tasting · ₱3,200 / Guest</span>
+                <h3 class="title-2">Bicol Hearth &amp; Heirloom Chili Night</h3>
+                <p class="event-summary">A 5-course tribute to Albay coconut cream, smoked pili nut emulsions, and rare heirloom chilies.</p>
+                <div class="event-footer">
+                  <button type="button" class="btn-text" data-open-event="bicol">
+                    <span>Details &amp; RSVP</span>
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </button>
+                  <span class="event-rsvp-tag" data-rsvp-badge="bicol" hidden>RSVP Saved</span>
+                </div>
+              </div>
+            </article>
           </li>
 
           <li>
-            <a href="#" class="label-2 footer-link hover-underline">Menus</a>
+            <article class="event-card">
+              <div class="event-banner">
+                <img src="./assets/images/event-2.jpg" width="480" height="360" loading="lazy" alt="Visayas Sustainable Seafood Harvest Dinner" class="img-cover" referrerpolicy="no-referrer">
+                <time class="event-date mono-num" datetime="2026-12-27">27 DEC 2026</time>
+              </div>
+              <div class="event-body">
+                <span class="event-category">Coastal Harvest · ₱3,600 / Guest</span>
+                <h3 class="title-2">Palawan &amp; Negros Sea Table</h3>
+                <p class="event-summary">Whole charcoal-grilled lapu-lapu, sea urchin rice, and cane-vinegar kinilaw flight with coastal wines.</p>
+                <div class="event-footer">
+                  <button type="button" class="btn-text" data-open-event="coastal">
+                    <span>Details &amp; RSVP</span>
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </button>
+                  <span class="event-rsvp-tag" data-rsvp-badge="coastal" hidden>RSVP Saved</span>
+                </div>
+              </div>
+            </article>
           </li>
 
           <li>
-            <a href="#" class="label-2 footer-link hover-underline">About Us</a>
+            <article class="event-card">
+              <div class="event-banner">
+                <img src="./assets/images/event-3.jpg" width="480" height="360" loading="lazy" alt="Cordillera Coffee & Davao Cacao Pairing" class="img-cover" referrerpolicy="no-referrer">
+                <time class="event-date mono-num" datetime="2027-01-09">09 JAN 2027</time>
+              </div>
+              <div class="event-body">
+                <span class="event-category">Afternoon Workshop · ₱1,850 / Guest</span>
+                <h3 class="title-2">Barako, Cacao &amp; Fermentation Lab</h3>
+                <p class="event-summary">Interactive tasting led by Chef Bianca Magpantay exploring Davao tablea tempering and Batangas coffee pairings.</p>
+                <div class="event-footer">
+                  <button type="button" class="btn-text" data-open-event="cacao">
+                    <span>Details &amp; RSVP</span>
+                    <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                  </button>
+                  <span class="event-rsvp-tag" data-rsvp-badge="cacao" hidden>RSVP Saved</span>
+                </div>
+              </div>
+            </article>
           </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Our Chefs</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Contact</a>
-          </li>
-
         </ul>
 
-        <ul class="footer-list">
+        <div class="text-center" style="margin-top: 40px;">
+          <button type="button" class="btn btn-outline" data-open-journal>Explore Culinary Journal</button>
+        </div>
+      </div>
+    </section>
+  </main>
 
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Facebook</a>
-          </li>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="header-logo" aria-label="Back to top">
+            <svg class="brand-mark" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="40" height="40" rx="8" stroke="#E5A93C" stroke-width="1.5"/>
+              <path d="M22 8.5C22 8.5 28 14.5 28 21.2C28 24.9 25.3 27.8 22 27.8C18.7 27.8 16 24.9 16 21.2C16 18.4 17.5 15.8 19 14.1C18.7 16.3 19.9 17.9 21.3 18.4C20.5 15.4 22 8.5 22 8.5Z" fill="#E5A93C"/>
+              <path d="M13 33.5H31" stroke="#F5F2EB" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-wordmark">ALAB</span>
+          </a>
+          <p class="footer-text">
+            142 Paseo de Roxas, Legazpi Village, Makati, Metro Manila 1229, Philippines · Open Daily <span class="mono-num">11:30 AM – 10:30 PM</span>.
+          </p>
 
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Instagram</a>
-          </li>
+          <form class="footer-newsletter" data-newsletter-form novalidate>
+            <label class="info-label" for="newsletter-email">Get Seasonal Menu Notes &amp; Private Invitations</label>
+            <div class="newsletter-row">
+              <input type="email" id="newsletter-email" name="email" class="input-field" placeholder="you@example.ph" autocomplete="email" required>
+              <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+            </div>
+            <span class="field-error" data-newsletter-error></span>
+            <div class="status-banner success" data-newsletter-status role="status" aria-live="polite"></div>
+          </form>
+        </div>
 
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Twitter</a>
-          </li>
+        <div>
+          <h3 class="footer-col-title">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#home" class="footer-link hover-underline">Home</a></li>
+            <li><a href="#menu" class="footer-link hover-underline">Seasonal Menus</a></li>
+            <li><a href="#about" class="footer-link hover-underline">Our Story</a></li>
+            <li><a href="#chefs" class="footer-link hover-underline">Culinary Team</a></li>
+            <li><a href="#events" class="footer-link hover-underline">Manila Events</a></li>
+            <li><a href="#reservation" class="footer-link hover-underline">Book A Table</a></li>
+          </ul>
+        </div>
 
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Youtube</a>
-          </li>
-
-          <li>
-            <a href="#" class="label-2 footer-link hover-underline">Google Map</a>
-          </li>
-
-        </ul>
-
+        <div>
+          <h3 class="footer-col-title">Connect &amp; Visit</h3>
+          <ul class="footer-list">
+            <li><button type="button" class="footer-link hover-underline" data-open-location>Makati Location &amp; Map</button></li>
+            <li><a href="tel:+63285550194" class="footer-link hover-underline mono-num">+63 2 8555 0194</a></li>
+            <li><a href="mailto:reservations@alabmanila.ph" class="footer-link hover-underline">reservations@alabmanila.ph</a></li>
+            <li><button type="button" class="footer-link hover-underline" data-social-channel="Instagram (@alabmanila)">Instagram</button></li>
+            <li><button type="button" class="footer-link hover-underline" data-social-channel="Facebook (/alabmanilaph)">Facebook</button></li>
+            <li><button type="button" class="footer-link hover-underline" data-open-story>Sourcing &amp; Press Kit</button></li>
+          </ul>
+        </div>
       </div>
 
       <div class="footer-bottom">
-
-        <p class="copyright">
-          &copy; 2022 Grilli. All Rights Reserved | Crafted by <a href="https://github.com/codewithsadee"
-            target="_blank" class="link">codewithsadee</a>
-        </p>
-
+        <p>&copy; 2026 Alab Manila. All Rights Reserved.</p>
+        <p>Designed &amp; Engineered by <strong style="color: var(--text-ivory); font-weight: 600;">Manuel Babaran</strong></p>
       </div>
-
     </div>
   </footer>
 
-
-
-
-
-  <!-- 
-    - #BACK TO TOP
-  -->
-
-  <a href="#top" class="back-top-btn active" aria-label="back to top" data-back-top-btn>
-    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  <!-- Back to Top -->
+  <a href="#top" class="back-top-btn" aria-label="Back to top" data-back-top-btn>
+    <ion-icon name="chevron-up-outline" aria-hidden="true"></ion-icon>
   </a>
 
+  <!-- Reusable Accessible Modal -->
+  <div class="modal-backdrop" data-modal-backdrop role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" data-modal-dialog>
+      <div class="modal-header">
+        <div>
+          <p class="section-kicker section-kicker-left" data-modal-kicker style="margin-bottom: 6px;"></p>
+          <h2 class="headline-2" id="modal-title" data-modal-title></h2>
+        </div>
+        <button type="button" class="close-btn" aria-label="Close dialog" data-modal-close>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+      </div>
+      <div class="modal-body" data-modal-body></div>
+    </div>
+  </div>
 
+  <!-- Toast -->
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
 
-
-
-  <!-- 
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!-- 
-    - ionicon link
-  -->
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
 </body>
 
 </html>
